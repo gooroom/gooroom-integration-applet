@@ -1,3 +1,9 @@
+gooroom-integration-applet (5.0.0+grm5~alpha1) unstable; urgency=medium
+
+  * Update version to gooroom-5.0 alpha1 release
+
+ -- jongkyung.woo <jkwoo@gooroom.kr>  Thu, 20 Nov 2025 17:32:16 +0900
+
 gooroom-integration-applet (0.4.2+grm4u1) unstable; urgency=medium
 
   [ cjheo ]
