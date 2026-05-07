@@ -1,0 +1,4 @@
+gooroom-integration-applet source: no-nmu-in-changelog
+gooroom-integration-applet source: source-nmu-has-incorrect-version-number
+gooroom-integration-applet source: latest-debian-changelog-entry-without-new-date
+gooroom-integration-applet source: unknown-field Original-Maintainer
