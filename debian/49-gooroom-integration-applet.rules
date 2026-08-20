@@ -1,0 +1,18 @@
+// gooroom-integration-applet — polkit JS rules
+//
+// Trixie(polkit 126)에서 .pkla(LocalAuthority) 백엔드가 제거돼 기존
+// debian/gooroom-integration-applet.pkla 의 규칙이 무시된다.
+// 아래는 그 .pkla([Control Systemd Units])와 1:1 동등한 JS 규칙이다(권한 범위 확대 없음).
+//
+//   .pkla                     -> JS
+//   Identity=unix-user:*      -> (모든 사용자, 별도 조건 없음)
+//   ResultActive=yes          -> (subject.active && subject.local) ? YES : NO
+//   ResultInactive=no / Any=no-> NO
+polkit.addRule(function(action, subject) {
+    if (action.id == "kr.gooroom.integration.applet.tablet-mode-change-helper") {
+        if (subject.active && subject.local) {
+            return polkit.Result.YES;
+        }
+        return polkit.Result.NO;
+    }
+});
