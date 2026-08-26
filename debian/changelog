@@ -1,3 +1,12 @@
+gooroom-integration-applet (5.0.0+grm5u2) gooroom-5.0; urgency=medium
+
+  * polkit 규칙을 JS 로 옮긴다
+  * Merge "Version 5.0.0+grm5u1 released" into gooroom-5.0
+  * Merge "Update version to gooroom-5.0 alpha1 release" into gooroom-5.0
+  * Update version to gooroom-5.0 alpha1 release
+
+ -- jongkyung.woo <jkwoo@gooroom.kr>  Wed, 26 Aug 2026 18:04:51 +0900
+
 gooroom-integration-applet (5.0.0+grm5u1) gooroom-5.0; urgency=medium
 
   * local package: Release for gooroom-5.0
